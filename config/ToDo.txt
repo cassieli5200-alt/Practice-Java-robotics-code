@@ -1,0 +1,6 @@
+[ ] - Shorten Intake Timeout (Zolo 348)
+[ ] - Test pattern shoots in zolo (Zolo 279)
+[ ] - Switch to a continuous manual shoot? (Zolo 317)
+[ ] - Switch to continuous long shoot/tune (Zolo 333)
+[ ] - add ASS tune in auto options
+[ ] - add only applicable auto options

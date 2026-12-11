@@ -1,0 +1,433 @@
+{
+  "pedroParam": {
+    "mass": 1.5,
+    "maxPower": 1,
+    "leftFrontMotorDirection": "REVERSE",
+    "leftRearMotorDirection": "REVERSE",
+    "rightFrontMotorDirection": "FORWARD",
+    "rightRearMotorDirection": "FORWARD",
+    "forwardTicksToInches": 0.0029624311879,
+    "strafeTicksToInches": 0.00298121506,
+    "turnTicksToInches": 0.008072,
+    "leftPodY": 8.0,
+    "rightPodY": -8.0,
+    "strafePodX": -1.5,
+    "leftEncoderDirection": 1,
+    "rightEncoderDirection": -1,
+    "strafeEncoderDirection": -1,
+    "xVelocity": 59.8,
+    "yVelocity": 50,
+    "forwardZeroPowerAcceleration": -34.5,
+    "lateralZeroPowerAcceleration": -52.15554,
+    "coefficientsTranslationalPIDF": {
+      "P": 0.15,
+      "I": 0.0,
+      "D": 0,
+      "F": 0.025
+    },
+    "coefficientsHeadingPIDF": {
+      "P": 0.7,
+      "I": 0.0,
+      "D": 0.0,
+      "F": 0.015
+    },
+    "coefficientsDrivePIDF": {
+      "P": 0.85,
+      "I": 0.00,
+      "D": 0.02,
+      "F": 0.01
+    }
+  },
+  "assParam": {
+    "llMultipler": 1,
+    "baseFlyWVelocity": 1200.0,
+    "minTurnPower": 0.075,
+    "maxTurnPower": 0.3,
+    "maxPowerTurnTime": 100,
+    "turnP": -0.8,
+    "dist0": 1.0,
+    "velocity0": 1100,
+    "dist1": 2.2,
+    "velocity1": 1600,
+    "veloDelta": 15,
+    "shootDelay": 150
+  },
+  "shootPID": {
+    "p": 0.00,
+    "i": 0.00,
+    "d": 0.00,
+    "f": 0.00
+  },
+  "cvParam": {
+    "redLowerBound": {
+      "val": [
+        240.0,
+        120.0,
+        120.0,
+        0.0
+      ]
+    },
+    "redUpperBound": {
+      "val": [
+        10.0,
+        255.0,
+        255.0,
+        0.0
+      ]
+    },
+    "greenLowerBound": {
+      "val": [
+        38.0,
+        50.0,
+        80.0,
+        0.0
+      ]
+    },
+    "greenUpperBound": {
+      "val": [
+        80.0,
+        255.0,
+        255.0,
+        0.0
+      ]
+    },
+    "yellowLowerBound": {
+      "val": [
+        20.0,
+        100.0,
+        100.0,
+        0.0
+      ]
+    },
+    "yellowUpperBound": {
+      "val": [
+        35.0,
+        255.0,
+        255.0,
+        0.0
+      ]
+    },
+    "blueLowerBound": {
+      "val": [
+        150.0,
+        100.0,
+        100.0,
+        0.0
+      ]
+    },
+    "blueUpperBound": {
+      "val": [
+        170.0,
+        255.0,
+        255.0,
+        0.0
+      ]
+    },
+    "whiteLowerBound": {
+      "val": [
+        0.0,
+        0.0,
+        230.0,
+        0.0
+      ]
+    },
+    "whiteUpperBound": {
+      "val": [
+        255.0,
+        255.0,
+        255.0,
+        0.0
+      ]
+    },
+    "blackLowerBound": {
+      "val": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "blackUpperBound": {
+      "val": [
+        255.0,
+        255.0,
+        30.0,
+        0.0
+      ]
+    }
+  },
+  "hardwareSpec": {
+    "hubLogoDirection": "UP",
+    "hubUsbDirection": "BACKWARD",
+    "usePinPoint": false,
+    "shootVelocity": 0,
+    "mecanumDrivePowerScaling": 1
+  },
+  "poses": {
+    "BLUE_NEAR_GOAL_START_POSE": {
+      "x": -49,
+      "y": -50,
+      "heading": 115
+    },
+    "RED_NEAR_GOAL_START_POSE": {
+      "x": -49,
+      "y": 50,
+      "heading": -115
+    },
+    "BLUE_NEAR_BASE_START_POSE": {
+      "x": 64,
+      "y": -16,
+      "heading": 0
+    },
+    "RED_NEAR_BASE_START_POSE": {
+      "x": 64,
+      "y": 16,
+      "heading": 0
+    },
+    "BLUE_GOAL_POSE": {
+      "x": -58.3465,
+      "y": -55.63,
+      "heading": -125
+    },
+    "RED_GOAL_POSE": {
+      "x": -58.3465,
+      "y": 55.63,
+      "heading": 125
+    },
+    "BLUE_SCORE_FROM_BASE_POSE": {
+      "x": -13,
+      "y": -16,
+      "heading": 50
+    },
+    "BLUE_SCORE_FROM_GOAL_POSE": {
+      "x": -13,
+      "y": -16,
+      "heading": -135
+    },
+    "BLUE_SCORE_FROM_GOAL_CONTROL_POSE": {
+      "x": -56,
+      "y": -37
+    },
+    "RED_SCORE_FROM_BASE_POSE": {
+      "x": -13,
+      "y": 16,
+      "heading": -50
+    },
+    "RED_SCORE_FROM_GOAL_POSE": {
+      "x": -28,
+      "y": 29,
+      "heading": 135
+    },
+    "RED_SCORE_FROM_GOAL_CONTROL_POSE": {
+      "x": -34,
+      "y": 53.5
+    },
+    "BLUE_PPG_POSE_1":{
+      "x": -13,
+      "y": -25,
+      "heading": 270
+    },
+    "BLUE_PPG_POSE_2":{
+      "x": -13,
+      "y": -31,
+      "heading": 270
+    },
+    "BLUE_PPG_POSE_3":{
+      "x": -13,
+      "y": -37,
+      "heading": 270
+    },
+    "BLUE_PPG_POSE_4":{
+      "x": -13,
+      "y": -43,
+      "heading": 270
+    },
+    "BLUE_PPG_POSE_5":{
+      "x": -11,
+      "y": -13,
+      "heading": 50
+    },
+    "BLUE_PPG_FROM_BASE_CONTROL_POSE_1":{
+      "x": -4,
+      "y": -15
+    },
+    "RED_PPG_FROM_BASE_CONTROL_POSE_1":{
+      "x": -4,
+      "y": 15
+    },
+    "BLUE_PPG_FROM_GOAL_CONTROL_POSE_1":{
+      "x": -4,
+      "y": -31
+    },
+    "RED_PPG_FROM_GOAL_CONTROL_POSE_1":{
+      "x": -4,
+      "y": 31
+    },
+    "RED_PPG_POSE_1":{
+      "x": -13,
+      "y": 25,
+      "heading": 90
+    },
+    "RED_PPG_POSE_2":{
+      "x": -13,
+      "y": 31,
+      "heading": 90
+    },
+    "RED_PPG_POSE_3":{
+      "x": -13,
+      "y": 37,
+      "heading": 90
+    },
+    "RED_PPG_POSE_4":{
+      "x": -13,
+      "y": 43,
+      "heading": 90
+    },
+    "RED_PPG_POSE_5":{
+      "x": -13,
+      "y": 16,
+      "heading": -50
+    },
+    "BLUE_PPG_FROM_BASE_CONTROL_POSE_2":{
+      "x": -22,
+      "y": -31
+    },
+    "RED_PPG_FROM_BASE_CONTROL_POSE_2":{
+      "x": -22,
+      "y": 31
+    },
+    "BLUE_PPG_FROM_GOAL_CONTROL_POSE_2":{
+      "x": -15,
+      "y": -33
+    },
+    "RED_PPG_FROM_GOAL_CONTROL_POSE_2":{
+      "x": -15,
+      "y": 33
+    },
+    "BLUE_PGP_POSE_1":{
+      "x": 14,
+      "y": -30,
+      "heading": 270
+    },
+    "BLUE_PGP_POSE_2": {
+      "x": 14,
+      "y": -33,
+      "heading": 270
+    },
+    "BLUE_PGP_POSE_3": {
+      "x": 14,
+      "y": -39,
+      "heading": 270
+    },
+    "BLUE_PGP_POSE_4": {
+      "x": 14,
+      "y": -46,
+      "heading": 270
+    },
+    "BLUE_PGP_POSE_5": {
+      "x": -11,
+      "y": -13,
+      "heading": 50
+    },
+    "RED_PGP_POSE_1":{
+      "x": 14,
+      "y": 30,
+      "heading": 90
+    },
+    "RED_PGP_POSE_2": {
+      "x": 14,
+      "y": 33,
+      "heading": 90
+    },
+    "RED_PGP_POSE_3": {
+      "x": 14,
+      "y": 39,
+      "heading": 90
+    },
+    "RED_PGP_POSE_4": {
+      "x": -14,
+      "y": 46,
+      "heading": 90
+    },
+    "RED_PGP_POSE_5": {
+      "x": -11,
+      "y": 13,
+      "heading": -50
+    },
+    "BLUE_GPP_POSE_1":{
+      "x":38,
+      "y": -30,
+      "heading": 270
+    },
+    "BLUE_GPP_CONTROL_POSE_1":{
+      "x": 4,
+      "y": 3,
+      "heading": 90
+    },
+    "BLUE_GPP_POSE_2":{
+      "x": 38,
+      "y": -33,
+      "heading": 270
+    },
+    "BLUE_GPP_POSE_3":{
+      "x": 38,
+      "y": 40,
+      "heading": 270
+    },
+    "BLUE_GPP_POSE_4":{
+      "x": 38,
+      "y": -46,
+      "heading": 270
+    },
+    "BLUE_GPP_POSE_5":{
+      "x": -10,
+      "y": -11,
+      "heading": 50
+    },
+    "RED_GPP_POSE_1":{
+      "x": 38,
+      "y": 30,
+      "heading": -270
+    },
+    "RED_GPP_POSE_2":{
+      "x": 38,
+      "y": 33,
+      "heading": -270
+    },
+    "RED_GPP_POSE_3": {
+      "x": 38,
+      "y": 40,
+      "heading": -270
+    },
+    "RED_GPP_POSE_4":{
+      "x": 38,
+      "y": 46,
+      "heading": -270
+    },
+    "RED_GPP_POSE_5":{
+      "x": -10,
+      "y": 11,
+      "heading": -50
+    },
+    "BLUE_GPP_CONTROL_POSE_5":{
+      "x": -28,
+      "y": -4
+    },
+    "RED_GPP_CONTROL_POSE_5":{
+      "x": 28,
+      "y": -4
+    }
+  },
+  "autonParam": {
+    "PPG_FIRST_ROTATE": 240,
+    "PPG_SECOND_ROTATE": 120,
+    "PPG_THIRD_ROTATE": 0,
+    "PGP_FIRST_ROTATE": 240,
+    "PGP_SECOND_ROTATE": 0,
+    "PGP_THIRD_ROTATE": 120,
+    "GPP_FIRST_ROTATE": 0,
+    "GPP_SECOND_ROTATE": 240,
+    "GPP_THIRD_ROTATE": 120,
+    "SHOOT_FIRST_OR_FINAL_ROTATE": 240
+  }
+}

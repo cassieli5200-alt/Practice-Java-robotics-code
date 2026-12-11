@@ -1,0 +1,644 @@
+{
+  "pedroParam": {
+    "mass": 12.3,
+    "maxPower": 1,
+    "leftFrontMotorDirection": "REVERSE",
+    "leftRearMotorDirection": "FORWARD",
+    "rightFrontMotorDirection": "FORWARD",
+    "rightRearMotorDirection": "REVERSE",
+    "forwardTicksToInches": 0.002574853518,
+    "strafeTicksToInches": 0.003613997555,
+    "turnTicksToInches": 0.0004567442,
+    "leftPodY": 2.875,
+    "rightPodY": -2.875,
+    "strafePodX": -5.25,
+    "leftEncoderDirection": 1,
+    "rightEncoderDirection": 1,
+    "strafeEncoderDirection": 1,
+    "xVelocity": 79.47,
+    "yVelocity": 63.919364869,
+    "forwardZeroPowerAcceleration": -25.91784863,
+    "lateralZeroPowerAcceleration": -53.30545989,
+    "centripetalScaling": 0.0005,
+    "coefficientsTranslationalPIDF": {
+      "P": 0.30,
+      "I": 0.0,
+      "D": 0.01,
+      "F": 0.015
+    },
+    "coefficientsHeadingPIDF": {
+      "P": 1.65,
+      "I": 0.01,
+      "D": 0.03,
+      "F": 0.01
+    },
+    "coefficientsDrivePIDF": {
+      "P": 0.85,
+      "I": 0.00,
+      "D": 0.02,
+      "F": 0.01
+    }
+  },
+  "flywheelPID": {
+    "coefficientsFlywheelVelocityPIDF":
+    {
+      "P": 120.0,
+      "I": 0.0,
+      "D": 0.015,
+      "F": 20
+    }
+  },
+  "assParam": {
+    "baseFlyWVelocity": 1650.0,
+    "baseLongFlyVelocity": 2150,
+    "minTurnPower": 0.06,
+    "minTurnPowerAuto": 0.05,
+    "maxTurnPower": 0.2,
+    "maxPowerTurnTime": 60,
+    "turnP": -1.5,
+    "turnI": -0.003,
+    "turnD": 0,
+    "dist0": 1.6,
+    "velocity0": 1600,
+    "dist1": 2.75,
+    "farDist0": 3.5,
+    "farDist1": 3.8,
+    "velocity1": 1850,
+    "farVelocity0": 2250,
+    "farVelocity1": 2450,
+    "veloDelta": 20,
+    "shootDelay": 100,
+    "blueTarget": {
+      "x": 0,
+      "y": 144,
+      "heading": 0
+    },
+    "redTarget": {
+      "x": 144,
+      "y": 144,
+      "heading": 0
+    }
+  },
+  "cvParam": {
+    "redLowerBound": {
+      "val": [
+        240.0,
+        120.0,
+        120.0,
+        0.0
+      ]
+    },
+    "redUpperBound": {
+      "val": [
+        10.0,
+        255.0,
+        255.0,
+        0.0
+      ]
+    },
+    "greenLowerBound": {
+      "val": [
+        38.0,
+        50.0,
+        80.0,
+        0.0
+      ]
+    },
+    "greenUpperBound": {
+      "val": [
+        80.0,
+        255.0,
+        255.0,
+        0.0
+      ]
+    },
+    "yellowLowerBound": {
+      "val": [
+        20.0,
+        100.0,
+        100.0,
+        0.0
+      ]
+    },
+    "yellowUpperBound": {
+      "val": [
+        35.0,
+        255.0,
+        255.0,
+        0.0
+      ]
+    },
+    "blueLowerBound": {
+      "val": [
+        150.0,
+        100.0,
+        100.0,
+        0.0
+      ]
+    },
+    "blueUpperBound": {
+      "val": [
+        170.0,
+        255.0,
+        255.0,
+        0.0
+      ]
+    },
+    "whiteLowerBound": {
+      "val": [
+        0.0,
+        0.0,
+        230.0,
+        0.0
+      ]
+    },
+    "whiteUpperBound": {
+      "val": [
+        255.0,
+        255.0,
+        255.0,
+        0.0
+      ]
+    },
+    "blackLowerBound": {
+      "val": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "blackUpperBound": {
+      "val": [
+        255.0,
+        255.0,
+        30.0,
+        0.0
+      ]
+    }
+  },
+  "hardwareSpec": {
+    "hubLogoDirection": "DOWN",
+    "hubUsbDirection": "RIGHT",
+    "usePinPoint": true,
+    "flywheelVelocityRotPerSec": 100,
+    "mecanumDrivePowerScaling": 1,
+    "flywheelMotorPPR": 28.0,
+    "flywheelMaxRPM": 5800,
+    "flywheelMediumVelocity": 1500,
+    "intakeMotorRPM": 1000,
+    "spindexerRotMaxVolt": 3.268,
+    "spindexerRotOffsetDeg": 20,
+    "spindexerRotPidKp": 0.005,
+    "spindexerRotPower": 0.85,
+    "spindexerRotTolerance": 3.0,
+    "spindexerTaskTimeout": 100,
+    "spindexerFlapTaskTimeout": 5000,
+    "spindexerFlapUpPos": 1025,
+    "spindexerFlapDownPos": 900,
+    "proximityValueNoBallThreshold": 6.2,
+    "intakeColorCheckNumber": 2,
+    "initialSpindexerRotPosVolts": 0.4,
+    "spindexerRotDegOffset": -17.0,
+    "spindexerRotPowerMin": 0.08,
+    "greenPurpleHueThresholdS1": 180,
+    "greenPurpleHueThresholdS2": 170,
+    "greenPurpleHueThresholdS3": 165,
+    "kickstandServo1UpPos": 2014,
+    "kickstandServo1DownPos": 1230,
+    "kickstandServo1HoldPos": 1880,
+    "kickstandServo2UpPos": 1734,
+    "kickstandServo2DownPos": 950,
+    "kickstandServo2HoldPos": 1600,
+    "continuousTimeout": 4000,
+    "continuousPower": 0.85,
+    "continuousPowerLong": 0.13,
+    "continuousDiff": 200,
+    "continuousFlyBoost": 700,
+    "continuous1stBallTune": 1500,
+    "hoodUpPos": 1975,
+    "hoodDownPos": 1125,
+    "continuousLongOffset": 300
+  },
+  "poses": {
+    "BLUE_NEAR_GOAL_START_POSE": {
+      "x": -47,
+      "y": -47.5,
+      "heading": -84
+    },
+    "RED_NEAR_GOAL_START_POSE": {
+      "x": -47,
+      "y": 47.5,
+      "heading": 84
+    },
+    "BLUE_NEAR_BASE_START_POSE": {
+      "x": 64,
+      "y": -16,
+      "heading": 0
+    },
+    "RED_NEAR_BASE_START_POSE": {
+      "x": 64,
+      "y": 16,
+      "heading": 0
+    },
+    "BLUE_NEAR_BASE_LONG_START_POSE": {
+      "x": 64,
+      "y": -16,
+      "heading": 0
+    },
+    "RED_NEAR_BASE_LONG_START_POSE": {
+      "x": 64,
+      "y": 16,
+      "heading": 0
+    },
+    "BLUE_READ_FROM_GOAL_POSE": {
+      "x": -44,
+      "y": -14,
+      "heading": 0
+    },
+    "BLUE_SCORE_FROM_GOAL_POSE": {
+      "x": -11,
+      "y": -12,
+      "heading": 45
+    },
+    "BLUE_SCORE_FROM_BASE2_POSE": {
+      "x": -20,
+      "y": -15,
+      "heading": 60
+    },
+    "RED_SCORE_FROM_BASE2_POSE": {
+      "x": -20,
+      "y": 17,
+      "heading": -60
+    },
+    "RED_READ_FROM_GOAL_POSE": {
+      "x": -44,
+      "y": 14,
+      "heading": 0
+    },
+    "RED_SCORE_FROM_GOAL_POSE": {
+      "x": -11,
+      "y": 12,
+      "heading": -45
+    },
+    "BLUE_SCORE_NEAR_BASE_LONG_POSE": {
+      "x": 57,
+      "y": -15,
+      "heading":25
+    },
+    "RED_SCORE_NEAR_BASE_LONG_POSE": {
+      "x": 57,
+      "y": 15,
+      "heading": -25
+    },
+    "BLUE_PARKING_AFTER_GOAL_PPG_POSE": {
+      "x": -15,
+      "y": -42,
+      "heading": 90
+    },
+    "RED_PARKING_AFTER_GOAL_PPG_POSE": {
+      "x": -15,
+      "y": 42,
+      "heading": -90
+    },
+    "BLUE_PARKING_AFTER_BASE_POSE": {
+      "x": -30,
+      "y": -15,
+      "heading": 90
+    },
+    "RED_PARKING_AFTER_BASE_POSE": {
+      "x": -35,
+      "y": 20,
+      "heading": -90
+    },
+    "BLUE_PARKING_LONGSHOOT_BASE_POSE": {
+      "x": 57,
+      "y": -25,
+      "heading": 0
+    },
+    "RED_PARKING_LONGSHOOT_BASE_POSE": {
+      "x": 57,
+      "y": 25,
+      "heading": 0
+    },
+    "BLUE_PPG_POSE_1":{
+      "x": -12,
+      "y": -28,
+      "heading": 270
+    },
+    "BLUE_PPG_POSE_2":{
+      "x": -12,
+      "y": -50,
+      "heading": 270
+    },
+    "BLUE_PPG_POSE_3":{
+      "x": -6,
+      "y": -55,
+      "heading": 270
+    },
+    "BLUE_PPG_POSE_5":{
+      "x": -14,
+      "y": -15,
+      "heading": 50
+    },
+    "BLUE_PPG_BASE_POSE_1":{
+      "x": -10,
+      "y": -30,
+      "heading": 270
+    },
+    "BLUE_PPG_BASE_POSE_2":{
+      "x": -8,
+      "y": -49,
+      "heading": 270
+    },
+    "BLUE_PPG_BASE_POSE_3":{
+      "x": 6,
+      "y": -55,
+      "heading": 270
+    },
+    "BLUE_PPG_BASE_POSE_5":{
+      "x": -1,
+      "y": -18,
+      "heading": 35
+    },
+    "RED_PPG_POSE_1":{
+      "x": -12,
+      "y": 28,
+      "heading": 90
+    },
+    "RED_PPG_POSE_2":{
+      "x": -12,
+      "y": 49,
+      "heading": 90
+    },
+    "RED_PPG_POSE_3":{
+      "x": 6,
+      "y": 55,
+      "heading": 90
+    },
+    "RED_PPG_POSE_5":{
+      "x": -14,
+      "y": 15,
+      "heading": -50
+    },
+    "RED_PPG_BASE_POSE_1":{
+      "x": -8,
+      "y": 30,
+      "heading": 90
+    },
+    "RED_PPG_BASE_POSE_2":{
+      "x": -8,
+      "y": 49,
+      "heading": 90
+    },
+    "RED_PPG_BASE_POSE_3":{
+      "x": 6,
+      "y": 55,
+      "heading": 90
+    },
+    "RED_PPG_BASE_POSE_5":{
+      "x": -1,
+      "y": 18,
+      "heading": -60
+    },
+    "BLUE_PGP_POSE_1":{
+      "x": 13.5,
+      "y": -31,
+      "heading": 270
+    },
+    "BLUE_PGP_POSE_2": {
+      "x": 13.5,
+      "y": -50,
+      "heading": 270
+    },
+    "BLUE_PGP_POSE_3": {
+      "x": 12,
+      "y": -52.5,
+      "heading": -100
+    },
+    "BLUE_PGP_POSE_4": {
+      "x": 15,
+      "y": -56,
+      "heading": -130
+    },
+    "BLUE_PGP_POSE_5": {
+      "x": -14,
+      "y": -13,
+      "heading": 45
+    },
+    "BLUE_PGP_BASE_POSE_1":{
+      "x": 15,
+      "y": -30,
+      "heading": 270
+    },
+    "BLUE_PGP_BASE_POSE_2": {
+      "x": 15,
+      "y": -50,
+      "heading": 270
+    },
+    "BLUE_PGP_BASE_POSE_3": {
+      "x": 9,
+      "y": -55,
+      "heading": 270
+    },
+    "BLUE_PGP_BASE_POSE_5": {
+      "x": -6,
+      "y": -16,
+      "heading": 50
+    },
+    "RED_PGP_POSE_1":{
+      "x": 13.5,
+      "y": 31,
+      "heading": 90
+    },
+    "RED_PGP_POSE_2": {
+      "x": 13.5,
+      "y": 49,
+      "heading": 90
+    },
+    "RED_PGP_POSE_3": {
+      "x": 12,
+      "y": 52,
+      "heading": 100
+    },
+    "RED_PGP_POSE_4": {
+      "x": 15,
+      "y": 56.5,
+      "heading": 130
+    },
+    "RED_PGP_POSE_5": {
+      "x": -11,
+      "y": 12,
+      "heading": -50
+    },
+    "RED_PGP_BASE_POSE_1":{
+      "x": 17,
+      "y": 32,
+      "heading": 90
+    },
+    "RED_PGP_BASE_POSE_2": {
+      "x": 17,
+      "y": 50,
+      "heading": 90
+    },
+    "RED_PGP_BASE_POSE_3": {
+      "x": 3,
+      "y": 57,
+      "heading": 90
+    },
+    "RED_PGP_BASE_POSE_5": {
+      "x": -16,
+      "y": 15,
+      "heading": -55
+    },
+    "BLUE_GPP_POSE_1":{
+      "x":37,
+      "y": -31,
+      "heading": 270
+    },
+    "BLUE_GPP_POSE_2":{
+      "x": 37,
+      "y": -48,
+      "heading": 270
+    },
+    "BLUE_GPP_CORNER_POSE_2":{
+      "x": 37,
+      "y": -49,
+      "heading": 270
+    },
+    "BLUE_GPP_POSE_5":{
+      "x": -28,
+      "y": -16,
+      "heading": 60
+    },
+    "BLUE_GPP_BASE_POSE_5":{
+      "x": -1,
+      "y": -18,
+      "heading": 40
+    },
+    "RED_GPP_POSE_1":{
+      "x": 35,
+      "y": 31,
+      "heading": -270
+    },
+    "RED_GPP_POSE_2":{
+      "x": 37,
+      "y": 48,
+      "heading": -270
+    },
+    "RED_GPP_CORNER_POSE_2":{
+      "x": 37,
+      "y": 48,
+      "heading": -270
+    },
+    "RED_GPP_POSE_5":{
+      "x": -28,
+      "y": 16,
+      "heading": -60
+    },
+    "RED_GPP_BASE_POSE_5":{
+      "x": -22,
+      "y": 17,
+      "heading": -58
+    },
+    "BLUE_CORNER_BASE_POSE_1":{
+      "x": 53.5,
+      "y": -55,
+      "heading": -15
+    },
+    "BLUE_CORNER_BASE_POSE_2":{
+      "x": 54.5,
+      "y": -57,
+      "heading": -35
+    },
+    "BLUE_CORNER_BASE_POSE_3":{
+      "x": 56.5,
+      "y": -61,
+      "heading": -10
+    },
+    "BLUE_CORNER_BASE_POSE_4":{
+      "x": 61,
+      "y": -61,
+      "heading": -5
+    },
+    "BLUE_CORNER2_BASE_POSE_1":{
+      "x": 55,
+      "y": -30,
+      "heading": -35
+    },
+    "BLUE_CORNER2_BASE_POSE_2":{
+      "x": 61,
+      "y": -52,
+      "heading": -110
+    },
+    "BLUE_CORNER2_BASE_POSE_3":{
+      "x": 56,
+      "y": -61,
+      "heading": -80
+    },
+    "BLUE_CORNER2_BASE_POSE_4":{
+      "x": 57,
+      "y": -52,
+      "heading":-50
+    },
+    "RED_CORNER_BASE_POSE_1":{
+      "x": 53,
+      "y": 55,
+      "heading": 15
+    },
+    "RED_CORNER_BASE_POSE_2":{
+      "x": 54.5,
+      "y": 57,
+      "heading": 35
+    },
+    "RED_CORNER_BASE_POSE_3":{
+      "x": 56.5,
+      "y": 61,
+      "heading": -10
+    },
+    "RED_CORNER_BASE_POSE_4":{
+      "x": 61,
+      "y": 61,
+      "heading": 5
+    },
+    "RED_CORNER2_BASE_POSE_1":{
+      "x": 55,
+      "y": 30,
+      "heading": 35
+    },
+    "RED_CORNER2_BASE_POSE_2":{
+      "x": 61,
+      "y": 60,
+      "heading": 110
+    },
+    "RED_CORNER2_BASE_POSE_3":{
+      "x": 56,
+      "y": 61,
+      "heading": 80
+    },
+    "RED_CORNER2_BASE_POSE_4":{
+      "x": 57,
+      "y": 53,
+      "heading":50
+    }
+  },
+  "autonParam": {
+    "SHOOT_FIRST_OR_FINAL_ROTATE":  0,
+    "INTAKE_FIRST_FINAL_ROTATION": 300,
+    "META_DELAY_SECOND_PICKUP": 0
+  },
+  "posesForAuto2": {
+    "RED_GOAL_SHOOT": {
+      "x": 86.739,
+      "y": 85.892,
+      "heading":-128
+    }
+  },
+  "auto2Param": {
+    "pathSpeed": 0.75,
+    "gatePathSpeed": 0.5,
+    "intakeTimeout": 3000,
+    "defaultPathTimeout": 6000,
+    "aimTaskTimeout": 2000
+  }
+}

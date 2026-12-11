@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<Robot type="FirstInspires-FTC">
+    <EthernetDevice name="limelight" serialNumber="EthernetOverUsb:eth0:172.29.0.26" name="limelight" port="-1" ipAddress="172.29.0.1" />
+    <LynxUsbDevice name="Control Hub Portal" serialNumber="(embedded)" parentModuleAddress="173">
+        <LynxModule name="Expansion Hub 2" port="2">
+            <goBILDA5202SeriesMotor name="intakeMotor" port="0" />
+            <goBILDA5202SeriesMotor name="flywheelMotor_L" port="1" />
+            <goBILDA5202SeriesMotor name="flywheelMotor_R" port="2" />
+            <goBILDA5202SeriesMotor name="intakeMotor2" port="3" />
+        </LynxModule>
+        <LynxModule name="Control Hub" port="173">
+            <goBILDA5202SeriesMotor name="RLMotor" port="0" />
+            <goBILDA5202SeriesMotor name="FRMotor" port="1" />
+            <goBILDA5202SeriesMotor name="RRMotor" port="2" />
+            <goBILDA5202SeriesMotor name="FLMotor" port="3" />
+            <ContinuousRotationServo name="spindexerRot" port="0" />
+            <Servo name="spindexerFlap" port="2" />
+            <Servo name="kickstandServo2" port="4" />
+            <Servo name="kickstandServo1" port="5" />
+            <AnalogInput name="spindexerRotEncoder" port="0" />
+            <DigitalDevice name="beamBreak" port="1" />
+            <Led name="led_green" port="2" />
+            <Led name="led_red" port="3" />
+            <RevColorSensorV3 name="slot2ColorSensor" port="0" bus="1" />
+            <RevColorSensorV3 name="slot3ColorSensor" port="0" bus="2" />
+            <ControlHubImuBHI260AP name="imu" port="0" bus="0" />
+            <RevColorSensorV3 name="slot1ColorSensor" port="1" bus="0" />
+            <goBILDAPinpoint name="pinpoint" port="0" bus="3" />
+        </LynxModule>
+    </LynxUsbDevice>
+</Robot>
